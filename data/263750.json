@@ -2,188 +2,8 @@
   "ticker": "263750",
   "name": "펄어비스",
   "total_shares": 64250000,
-  "updated_at": "2026-12-03 08:30",
+  "updated_at": "2026-12-24 13:32",
   "records": [
-    {
-      "date": "2025-12-01",
-      "close": 38050,
-      "volume": 241228,
-      "short_vol": 7.8,
-      "balance": 78.05,
-      "ratio": 1.215,
-      "balance_chg": 0,
-      "bal_5ma": 0,
-      "price_5ma": 0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-02",
-      "close": 38700,
-      "volume": 138447,
-      "short_vol": 5.2,
-      "balance": 75.92,
-      "ratio": 1.182,
-      "balance_chg": -2.12,
-      "bal_5ma": 0,
-      "price_5ma": 0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-03",
-      "close": 38350,
-      "volume": 103572,
-      "short_vol": 14.9,
-      "balance": 77.2,
-      "ratio": 1.202,
-      "balance_chg": 1.27,
-      "bal_5ma": 0,
-      "price_5ma": 0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-04",
-      "close": 38700,
-      "volume": 222507,
-      "short_vol": 25.7,
-      "balance": 74.98,
-      "ratio": 1.167,
-      "balance_chg": -2.22,
-      "bal_5ma": 0,
-      "price_5ma": 0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-05",
-      "close": 38650,
-      "volume": 122140,
-      "short_vol": 19.5,
-      "balance": 76.99,
-      "ratio": 1.198,
-      "balance_chg": 2.02,
-      "bal_5ma": 76.63,
-      "price_5ma": 38490.0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-08",
-      "close": 37750,
-      "volume": 113356,
-      "short_vol": 24.2,
-      "balance": 78.48,
-      "ratio": 1.221,
-      "balance_chg": 1.49,
-      "bal_5ma": 76.71,
-      "price_5ma": 38430.0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-09",
-      "close": 37150,
-      "volume": 479700,
-      "short_vol": 7.1,
-      "balance": 75.59,
-      "ratio": 1.176,
-      "balance_chg": -2.89,
-      "bal_5ma": 76.65,
-      "price_5ma": 38120.0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-10",
-      "close": 37700,
-      "volume": 250102,
-      "short_vol": 17.2,
-      "balance": 72.86,
-      "ratio": 1.134,
-      "balance_chg": -2.72,
-      "bal_5ma": 75.78,
-      "price_5ma": 37990.0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-11",
-      "close": 37300,
-      "volume": 261836,
-      "short_vol": 21.8,
-      "balance": 69.17,
-      "ratio": 1.077,
-      "balance_chg": -3.69,
-      "bal_5ma": 74.62,
-      "price_5ma": 37710.0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-12",
-      "close": 37500,
-      "volume": 119781,
-      "short_vol": 15.4,
-      "balance": 69.83,
-      "ratio": 1.087,
-      "balance_chg": 0.66,
-      "bal_5ma": 73.18,
-      "price_5ma": 37480.0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-15",
-      "close": 37700,
-      "volume": 112614,
-      "short_vol": 16.3,
-      "balance": 69.63,
-      "ratio": 1.084,
-      "balance_chg": -0.2,
-      "bal_5ma": 71.41,
-      "price_5ma": 37470.0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-16",
-      "close": 37450,
-      "volume": 198353,
-      "short_vol": 23.2,
-      "balance": 69.53,
-      "ratio": 1.082,
-      "balance_chg": -0.11,
-      "bal_5ma": 70.2,
-      "price_5ma": 37530.0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-17",
-      "close": 37350,
-      "volume": 148692,
-      "short_vol": 25.8,
-      "balance": 70.77,
-      "ratio": 1.101,
-      "balance_chg": 1.24,
-      "bal_5ma": 69.78,
-      "price_5ma": 37460.0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-18",
-      "close": 36550,
-      "volume": 147306,
-      "short_vol": 27.1,
-      "balance": 71.67,
-      "ratio": 1.115,
-      "balance_chg": 0.9,
-      "bal_5ma": 70.28,
-      "price_5ma": 37310.0,
-      "price_20ma": 0
-    },
-    {
-      "date": "2025-12-19",
-      "close": 36350,
-      "volume": 282839,
-      "short_vol": 24.0,
-      "balance": 77.13,
-      "ratio": 1.2,
-      "balance_chg": 5.46,
-      "bal_5ma": 71.74,
-      "price_5ma": 37080.0,
-      "price_20ma": 0
-    },
     {
       "date": "2025-12-22",
       "close": 36200,
@@ -191,9 +11,9 @@
       "short_vol": 18.8,
       "balance": 78.37,
       "ratio": 1.22,
-      "balance_chg": 1.25,
-      "bal_5ma": 73.49,
-      "price_5ma": 36780.0,
+      "balance_chg": 0,
+      "bal_5ma": 0,
+      "price_5ma": 0,
       "price_20ma": 0
     },
     {
@@ -204,8 +24,8 @@
       "balance": 79.91,
       "ratio": 1.244,
       "balance_chg": 1.53,
-      "bal_5ma": 75.57,
-      "price_5ma": 36520.0,
+      "bal_5ma": 0,
+      "price_5ma": 0,
       "price_20ma": 0
     },
     {
@@ -216,8 +36,8 @@
       "balance": 80.13,
       "ratio": 1.247,
       "balance_chg": 0.22,
-      "bal_5ma": 77.44,
-      "price_5ma": 36520.0,
+      "bal_5ma": 0,
+      "price_5ma": 0,
       "price_20ma": 0
     },
     {
@@ -228,8 +48,8 @@
       "balance": 80.9,
       "ratio": 1.259,
       "balance_chg": 0.77,
-      "bal_5ma": 79.29,
-      "price_5ma": 36630.0,
+      "bal_5ma": 0,
+      "price_5ma": 0,
       "price_20ma": 0
     },
     {
@@ -242,7 +62,7 @@
       "balance_chg": 1.85,
       "bal_5ma": 80.41,
       "price_5ma": 36800.0,
-      "price_20ma": 37462.0
+      "price_20ma": 0
     },
     {
       "date": "2025-12-30",
@@ -254,7 +74,7 @@
       "balance_chg": 1.42,
       "bal_5ma": 81.57,
       "price_5ma": 37040.0,
-      "price_20ma": 37430.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-02",
@@ -266,7 +86,7 @@
       "balance_chg": -5.3,
       "bal_5ma": 81.36,
       "price_5ma": 37770.0,
-      "price_20ma": 37485.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-05",
@@ -278,7 +98,7 @@
       "balance_chg": 5.59,
       "bal_5ma": 82.23,
       "price_5ma": 37840.0,
-      "price_20ma": 37452.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-06",
@@ -290,7 +110,7 @@
       "balance_chg": 1.06,
       "bal_5ma": 83.15,
       "price_5ma": 38060.0,
-      "price_20ma": 37428.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-07",
@@ -302,7 +122,7 @@
       "balance_chg": 1.73,
       "bal_5ma": 84.05,
       "price_5ma": 38150.0,
-      "price_20ma": 37378.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-08",
@@ -314,7 +134,7 @@
       "balance_chg": 1.29,
       "bal_5ma": 84.92,
       "price_5ma": 38280.0,
-      "price_20ma": 37392.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-09",
@@ -326,7 +146,7 @@
       "balance_chg": 3.24,
       "bal_5ma": 87.5,
       "price_5ma": 37870.0,
-      "price_20ma": 37422.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-12",
@@ -338,7 +158,7 @@
       "balance_chg": 0.8,
       "bal_5ma": 89.12,
       "price_5ma": 38150.0,
-      "price_20ma": 37492.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-13",
@@ -350,7 +170,7 @@
       "balance_chg": 1.73,
       "bal_5ma": 90.88,
       "price_5ma": 38450.0,
-      "price_20ma": 37612.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-14",
@@ -362,7 +182,7 @@
       "balance_chg": 0.9,
       "bal_5ma": 92.47,
       "price_5ma": 38970.0,
-      "price_20ma": 37750.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-15",
@@ -374,7 +194,7 @@
       "balance_chg": 0.27,
       "bal_5ma": 93.85,
       "price_5ma": 39340.0,
-      "price_20ma": 37860.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-16",
@@ -386,7 +206,7 @@
       "balance_chg": -1.42,
       "bal_5ma": 94.31,
       "price_5ma": 39660.0,
-      "price_20ma": 37955.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-19",
@@ -398,7 +218,7 @@
       "balance_chg": -1.09,
       "bal_5ma": 94.38,
       "price_5ma": 39930.0,
-      "price_20ma": 38110.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-20",
@@ -410,7 +230,7 @@
       "balance_chg": 1.42,
       "bal_5ma": 94.4,
       "price_5ma": 40310.0,
-      "price_20ma": 38362.0
+      "price_20ma": 0
     },
     {
       "date": "2026-01-21",
@@ -2931,6 +2751,198 @@
       "bal_5ma": 87.35,
       "price_5ma": 28870.0,
       "price_20ma": 29550.0
+    },
+    {
+      "date": "2026-12-01",
+      "close": 30700,
+      "volume": 258775,
+      "short_vol": 82.6,
+      "balance": 96.5,
+      "ratio": 1.502,
+      "balance_chg": 6.25,
+      "bal_5ma": 88.72,
+      "price_5ma": 29640.0,
+      "price_20ma": 29530.0
+    },
+    {
+      "date": "2026-12-02",
+      "close": 31900,
+      "volume": 311951,
+      "short_vol": 39.0,
+      "balance": 91.16,
+      "ratio": 1.419,
+      "balance_chg": -5.34,
+      "bal_5ma": 89.6,
+      "price_5ma": 30440.0,
+      "price_20ma": 29572.0
+    },
+    {
+      "date": "2026-12-03",
+      "close": 32800,
+      "volume": 242140,
+      "short_vol": 48.0,
+      "balance": 95.39,
+      "ratio": 1.485,
+      "balance_chg": 4.24,
+      "bal_5ma": 91.11,
+      "price_5ma": 31400.0,
+      "price_20ma": 29610.0
+    },
+    {
+      "date": "2026-12-04",
+      "close": 31400,
+      "volume": 302912,
+      "short_vol": 81.9,
+      "balance": 100.5,
+      "ratio": 1.564,
+      "balance_chg": 5.11,
+      "bal_5ma": 94.76,
+      "price_5ma": 31620.0,
+      "price_20ma": 29538.0
+    },
+    {
+      "date": "2026-12-07",
+      "close": 31650,
+      "volume": 207636,
+      "short_vol": 59.8,
+      "balance": 100.4,
+      "ratio": 1.563,
+      "balance_chg": -0.1,
+      "bal_5ma": 96.79,
+      "price_5ma": 31690.0,
+      "price_20ma": 29520.0
+    },
+    {
+      "date": "2026-12-08",
+      "close": 32100,
+      "volume": 142256,
+      "short_vol": 47.5,
+      "balance": 100.92,
+      "ratio": 1.571,
+      "balance_chg": 0.52,
+      "bal_5ma": 97.68,
+      "price_5ma": 31970.0,
+      "price_20ma": 29528.0
+    },
+    {
+      "date": "2026-12-09",
+      "close": 33450,
+      "volume": 423462,
+      "short_vol": 72.4,
+      "balance": 92.16,
+      "ratio": 1.434,
+      "balance_chg": -8.76,
+      "bal_5ma": 97.88,
+      "price_5ma": 32280.0,
+      "price_20ma": 29640.0
+    },
+    {
+      "date": "2026-12-10",
+      "close": 34900,
+      "volume": 1058131,
+      "short_vol": 143.0,
+      "balance": 85.49,
+      "ratio": 1.331,
+      "balance_chg": -6.68,
+      "bal_5ma": 95.9,
+      "price_5ma": 32700.0,
+      "price_20ma": 29945.0
+    },
+    {
+      "date": "2026-12-11",
+      "close": 34150,
+      "volume": 251488,
+      "short_vol": 81.3,
+      "balance": 85.66,
+      "ratio": 1.333,
+      "balance_chg": 0.18,
+      "bal_5ma": 92.93,
+      "price_5ma": 33250.0,
+      "price_20ma": 30278.0
+    },
+    {
+      "date": "2026-12-14",
+      "close": 35000,
+      "volume": 186148,
+      "short_vol": 47.0,
+      "balance": 86.7,
+      "ratio": 1.349,
+      "balance_chg": 1.04,
+      "bal_5ma": 90.19,
+      "price_5ma": 33920.0,
+      "price_20ma": 30640.0
+    },
+    {
+      "date": "2026-12-15",
+      "close": 34550,
+      "volume": 273509,
+      "short_vol": 90.5,
+      "balance": 89.16,
+      "ratio": 1.388,
+      "balance_chg": 2.45,
+      "bal_5ma": 87.83,
+      "price_5ma": 34410.0,
+      "price_20ma": 30988.0
+    },
+    {
+      "date": "2026-12-16",
+      "close": 33050,
+      "volume": 342422,
+      "short_vol": 95.5,
+      "balance": 102.42,
+      "ratio": 1.594,
+      "balance_chg": 13.26,
+      "bal_5ma": 89.89,
+      "price_5ma": 34330.0,
+      "price_20ma": 31210.0
+    },
+    {
+      "date": "2026-12-17",
+      "close": 28500,
+      "volume": 1344608,
+      "short_vol": 403.2,
+      "balance": 163.95,
+      "ratio": 2.552,
+      "balance_chg": 61.53,
+      "bal_5ma": 105.58,
+      "price_5ma": 33050.0,
+      "price_20ma": 31172.0
+    },
+    {
+      "date": "2026-12-18",
+      "close": 28800,
+      "volume": 384313,
+      "short_vol": 0.7,
+      "balance": 147.26,
+      "ratio": 2.292,
+      "balance_chg": -16.69,
+      "bal_5ma": 117.9,
+      "price_5ma": 31980.0,
+      "price_20ma": 31215.0
+    },
+    {
+      "date": "2026-12-21",
+      "close": 28950,
+      "volume": 239780,
+      "short_vol": 47.3,
+      "balance": 149.25,
+      "ratio": 2.323,
+      "balance_chg": 1.99,
+      "bal_5ma": 130.41,
+      "price_5ma": 30770.0,
+      "price_20ma": 31312.0
+    },
+    {
+      "date": "2026-12-22",
+      "close": 28800,
+      "volume": 171551,
+      "short_vol": 44.0,
+      "balance": 152.76,
+      "ratio": 2.378,
+      "balance_chg": 3.51,
+      "bal_5ma": 143.13,
+      "price_5ma": 29620.0,
+      "price_20ma": 31410.0
     }
   ]
 }

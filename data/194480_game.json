@@ -2,7 +2,7 @@
   "ticker": "194480",
   "name": "데브시스터즈",
   "total_shares": 12988480,
-  "updated_at": "2026-12-25 13:40",
+  "updated_at": "2026-12-25 16:37",
   "records": [
     {
       "date": "2025-05-19",
@@ -6400,7 +6400,7 @@
       "short_vol": 4.0,
       "balance": 4.82,
       "ratio": 0.371,
-      "balance_chg": 0.73,
+      "balance_chg": 0,
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,
@@ -6467,8 +6467,8 @@
       "balance": 5.5,
       "ratio": 0.423,
       "balance_chg": 0.0,
-      "bal_5ma": 4.98,
-      "price_5ma": 9850.0,
+      "bal_5ma": 0,
+      "price_5ma": 0,
       "price_20ma": 0,
       "foreign_rate": 5.64,
       "market_cap_b": 1189,

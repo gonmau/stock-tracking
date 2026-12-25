@@ -2,7 +2,7 @@
   "ticker": "123420",
   "name": "선데이토즈",
   "total_shares": 14030000,
-  "updated_at": "2026-12-25 13:41",
+  "updated_at": "2026-12-25 16:38",
   "records": [
     {
       "date": "2025-05-19",
@@ -6400,7 +6400,7 @@
       "short_vol": 0.1,
       "balance": 3.21,
       "ratio": 0.228,
-      "balance_chg": 0.0,
+      "balance_chg": 0,
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,
@@ -6467,8 +6467,8 @@
       "balance": 3.21,
       "ratio": 0.228,
       "balance_chg": 0.0,
-      "bal_5ma": 3.21,
-      "price_5ma": 5394.0,
+      "bal_5ma": 0,
+      "price_5ma": 0,
       "price_20ma": 0,
       "foreign_rate": 5.12,
       "market_cap_b": 560,

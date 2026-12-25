@@ -2,7 +2,7 @@
   "ticker": "263750",
   "name": "펄어비스",
   "total_shares": 64250000,
-  "updated_at": "2026-12-24 23:33",
+  "updated_at": "2026-12-25 13:36",
   "records": [
     {
       "date": "2025-05-19",
@@ -6382,7 +6382,7 @@
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,
-      "foreign_rate": 5.37,
+      "foreign_rate": 5.31,
       "market_cap_b": 17848,
       "per": 0.0,
       "pbr": 2.18,
@@ -6404,7 +6404,7 @@
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,
-      "foreign_rate": 5.37,
+      "foreign_rate": 5.31,
       "market_cap_b": 18288,
       "per": 0.0,
       "pbr": 2.24,
@@ -6426,7 +6426,7 @@
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,
-      "foreign_rate": 5.37,
+      "foreign_rate": 5.31,
       "market_cap_b": 18068,
       "per": 0.0,
       "pbr": 2.21,
@@ -6448,7 +6448,7 @@
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,
-      "foreign_rate": 5.37,
+      "foreign_rate": 5.31,
       "market_cap_b": 17785,
       "per": 0.0,
       "pbr": 2.18,
@@ -6458,6 +6458,28 @@
       "vol_ratio": 0,
       "short_cover_signal": 0,
       "short_attack_signal": 1
+    },
+    {
+      "date": "2026-12-23",
+      "close": 29150,
+      "volume": 224264,
+      "short_vol": 44.0,
+      "balance": 152.76,
+      "ratio": 2.378,
+      "balance_chg": 0.0,
+      "bal_5ma": 153.2,
+      "price_5ma": 28840.0,
+      "price_20ma": 0,
+      "foreign_rate": 5.31,
+      "market_cap_b": 18319,
+      "per": 0.0,
+      "pbr": 2.24,
+      "div_yield": 0.0,
+      "trading_value_b": 0.0,
+      "turnover": 0.349,
+      "vol_ratio": 0,
+      "short_cover_signal": 0,
+      "short_attack_signal": 0
     }
   ]
 }

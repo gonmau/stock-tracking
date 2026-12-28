@@ -2,7 +2,7 @@
   "ticker": "095660",
   "name": "네오위즈",
   "total_shares": 18652100,
-  "updated_at": "2026-12-25 23:28",
+  "updated_at": "2026-12-28 13:47",
   "records": [
     {
       "date": "2025-05-19",
@@ -6477,6 +6477,28 @@
       "div_yield": 1.85,
       "trading_value_b": 0.0,
       "turnover": 0.14,
+      "vol_ratio": 0,
+      "short_cover_signal": 0,
+      "short_attack_signal": 0
+    },
+    {
+      "date": "2026-12-24",
+      "close": 16360,
+      "volume": 7876,
+      "short_vol": 1.0,
+      "balance": 0.0,
+      "ratio": 0.0,
+      "balance_chg": 0.0,
+      "bal_5ma": 0.0,
+      "price_5ma": 16120.0,
+      "price_20ma": 0,
+      "foreign_rate": 19.3,
+      "market_cap_b": 3529,
+      "per": 6.47,
+      "pbr": 0.61,
+      "div_yield": 1.86,
+      "trading_value_b": 0.0,
+      "turnover": 0.042,
       "vol_ratio": 0,
       "short_cover_signal": 0,
       "short_attack_signal": 0

@@ -2,7 +2,7 @@
   "ticker": "251270",
   "name": "넷마블",
   "total_shares": 84739137,
-  "updated_at": "2026-12-28 19:51",
+  "updated_at": "2026-12-28 21:46",
   "records": [
     {
       "date": "2025-05-19",
@@ -6463,7 +6463,7 @@
       "date": "2026-12-23",
       "close": 31850,
       "volume": 138661,
-      "short_vol": 25.1,
+      "short_vol": 32.7,
       "balance": 0.0,
       "ratio": 0.0,
       "balance_chg": 0.0,
@@ -6485,7 +6485,7 @@
       "date": "2026-12-24",
       "close": 31750,
       "volume": 58878,
-      "short_vol": 25.1,
+      "short_vol": 32.7,
       "balance": 0.0,
       "ratio": 0.0,
       "balance_chg": 0.0,

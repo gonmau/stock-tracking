@@ -2,7 +2,7 @@
   "ticker": "078340",
   "name": "컴투스",
   "total_shares": 11367920,
-  "updated_at": "2026-12-28 19:54",
+  "updated_at": "2026-12-28 21:49",
   "records": [
     {
       "date": "2025-05-19",
@@ -6463,7 +6463,7 @@
       "date": "2026-12-23",
       "close": 28950,
       "volume": 31958,
-      "short_vol": 3.9,
+      "short_vol": 4.1,
       "balance": 0.0,
       "ratio": 0.0,
       "balance_chg": 0.0,
@@ -6485,7 +6485,7 @@
       "date": "2026-12-24",
       "close": 28400,
       "volume": 42360,
-      "short_vol": 3.9,
+      "short_vol": 4.1,
       "balance": 0.0,
       "ratio": 0.0,
       "balance_chg": 0.0,

@@ -2,7 +2,7 @@
   "ticker": "069080",
   "name": "웹젠",
   "total_shares": 30098760,
-  "updated_at": "2026-12-28 19:55",
+  "updated_at": "2026-12-28 21:50",
   "records": [
     {
       "date": "2025-05-19",
@@ -6463,7 +6463,7 @@
       "date": "2026-12-23",
       "close": 12380,
       "volume": 42887,
-      "short_vol": 7.4,
+      "short_vol": 5.2,
       "balance": 0.0,
       "ratio": 0.0,
       "balance_chg": 0.0,
@@ -6485,7 +6485,7 @@
       "date": "2026-12-24",
       "close": 12280,
       "volume": 27076,
-      "short_vol": 7.4,
+      "short_vol": 5.2,
       "balance": 0.0,
       "ratio": 0.0,
       "balance_chg": 0.0,

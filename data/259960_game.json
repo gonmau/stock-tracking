@@ -2,7 +2,7 @@
   "ticker": "259960",
   "name": "크래프톤",
   "total_shares": 44039000,
-  "updated_at": "2026-12-29 23:47",
+  "updated_at": "2026-12-30 00:32",
   "records": [
     {
       "date": "2025-05-19",
@@ -6502,6 +6502,28 @@
       "vol_ratio": 0,
       "short_cover_signal": 0,
       "short_attack_signal": 1
+    },
+    {
+      "date": "2026-12-28",
+      "close": 200000,
+      "volume": 85432,
+      "short_vol": 9.6,
+      "balance": 37.62,
+      "ratio": 0.854,
+      "balance_chg": 0.0,
+      "bal_5ma": 36.72,
+      "price_5ma": 197040.0,
+      "price_20ma": 0,
+      "foreign_rate": 42.88,
+      "market_cap_b": 90556,
+      "per": 12.1,
+      "pbr": 1.26,
+      "div_yield": 1.13,
+      "trading_value_b": 0.0,
+      "turnover": 0.194,
+      "vol_ratio": 0,
+      "short_cover_signal": 0,
+      "short_attack_signal": 0
     }
   ]
 }

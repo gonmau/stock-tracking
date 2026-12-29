@@ -2,7 +2,7 @@
   "ticker": "462870",
   "name": "시프트업",
   "total_shares": 50000000,
-  "updated_at": "2026-12-29 19:27",
+  "updated_at": "2026-12-29 20:59",
   "records": [
     {
       "date": "2025-05-19",
@@ -6485,10 +6485,10 @@
       "date": "2026-12-24",
       "close": 28800,
       "volume": 39609,
-      "short_vol": 8.3,
-      "balance": 48.66,
-      "ratio": 0.973,
-      "balance_chg": 0.0,
+      "short_vol": 4.5,
+      "balance": 47.42,
+      "ratio": 0.948,
+      "balance_chg": -1.23,
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,

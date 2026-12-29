@@ -2,7 +2,7 @@
   "ticker": "036570",
   "name": "엔씨소프트",
   "total_shares": 21954022,
-  "updated_at": "2026-12-29 19:26",
+  "updated_at": "2026-12-29 20:58",
   "records": [
     {
       "date": "2025-05-19",
@@ -6485,7 +6485,7 @@
       "date": "2026-12-24",
       "close": 183600,
       "volume": 41452,
-      "short_vol": 2.8,
+      "short_vol": 1.6,
       "balance": 0.97,
       "ratio": 0.044,
       "balance_chg": 0.0,

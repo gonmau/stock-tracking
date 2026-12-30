@@ -2,7 +2,7 @@
   "ticker": "293490",
   "name": "카카오게임즈",
   "total_shares": 134986390,
-  "updated_at": "2026-12-30 19:18",
+  "updated_at": "2026-12-30 20:31",
   "records": [
     {
       "date": "2025-05-19",
@@ -6507,10 +6507,10 @@
       "date": "2026-12-28",
       "close": 12580,
       "volume": 410344,
-      "short_vol": 14.7,
-      "balance": 38.33,
-      "ratio": 0.284,
-      "balance_chg": 0.0,
+      "short_vol": 33.5,
+      "balance": 38.47,
+      "ratio": 0.285,
+      "balance_chg": 0.14,
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,

@@ -2,7 +2,7 @@
   "ticker": "263750",
   "name": "펄어비스",
   "total_shares": 64250000,
-  "updated_at": "2026-12-30 19:17",
+  "updated_at": "2026-12-30 20:30",
   "records": [
     {
       "date": "2025-05-19",
@@ -6507,10 +6507,10 @@
       "date": "2026-12-28",
       "close": 28750,
       "volume": 163944,
-      "short_vol": 25.4,
-      "balance": 146.37,
-      "ratio": 2.278,
-      "balance_chg": 0.0,
+      "short_vol": 31.7,
+      "balance": 141.24,
+      "ratio": 2.198,
+      "balance_chg": -5.13,
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,

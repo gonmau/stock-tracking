@@ -2,7 +2,7 @@
   "ticker": "112040",
   "name": "위메이드",
   "total_shares": 37600000,
-  "updated_at": "2026-12-31 14:02",
+  "updated_at": "2026-12-31 16:54",
   "records": [
     {
       "date": "2025-05-19",
@@ -6488,7 +6488,7 @@
       "short_vol": 9.0,
       "balance": 67.42,
       "ratio": 1.793,
-      "balance_chg": -0.21,
+      "balance_chg": 0,
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,

@@ -2,7 +2,7 @@
   "ticker": "067000",
   "name": "조이시티",
   "total_shares": 27000000,
-  "updated_at": "2026-12-31 14:02",
+  "updated_at": "2026-12-31 16:54",
   "records": [
     {
       "date": "2025-05-19",
@@ -6488,7 +6488,7 @@
       "short_vol": 17.8,
       "balance": 15.14,
       "ratio": 0.561,
-      "balance_chg": 0.29,
+      "balance_chg": 0,
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,

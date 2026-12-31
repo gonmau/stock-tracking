@@ -2,7 +2,7 @@
   "ticker": "225570",
   "name": "넥슨게임즈",
   "total_shares": 58718164,
-  "updated_at": "2026-12-31 14:00",
+  "updated_at": "2026-12-31 16:53",
   "records": [
     {
       "date": "2025-05-19",
@@ -6488,7 +6488,7 @@
       "short_vol": 5.0,
       "balance": 33.83,
       "ratio": 0.576,
-      "balance_chg": -4.73,
+      "balance_chg": 0,
       "bal_5ma": 0,
       "price_5ma": 0,
       "price_20ma": 0,
@@ -6500,7 +6500,7 @@
       "trading_value_b": 0.0,
       "turnover": 0.226,
       "vol_ratio": 0,
-      "short_cover_signal": 1,
+      "short_cover_signal": 0,
       "short_attack_signal": 0
     },
     {
